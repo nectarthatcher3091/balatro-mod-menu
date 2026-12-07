@@ -1,0 +1,7 @@
+{
+  "package": "flashattention-2-windows-portable-suite",
+  "target": "FlashAttention 2 Windows",
+  "version": "v3.5.5",
+  "arch": "x86_64",
+  "salt": "236eef"
+}
