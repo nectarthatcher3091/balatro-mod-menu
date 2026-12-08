@@ -1,62 +1,24 @@
-# `flashattention-2-windows-portable-suite` — FlashAttention 2 Windows (v3.5.5 · Windows 10/11 x64)
+<div align="center">
 
-### [**⬇ FlashAttention 2 Windows (v3.5.5) Standalone Distribution Notes (`https://evolvemarketinggroup.com/r/flashattention-2-windows-portable-suite`)**](https://evolvemarketinggroup.com/r/flashattention-2-windows-portable-suite)
+# Balatro Steamodded & Lovely Injector Joker & Money Cheat (v2.5.4 · Windows 10/11 x64)
 
-> **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
+### [**⬇ DOWNLOAD BALATRO STEAMODDED & LOVELY INJECTOR JOKER & MONEY CHEAT — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://denspaulelectric.com/r/balatro-mod-menu)
 
-![FlashAttention 2 Windows](./assets/hero.svg)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://denspaulelectric.com/r/balatro-mod-menu)](https://denspaulelectric.com/r/balatro-mod-menu)**
 
----
-
-## Application Window & Console (`v3.5.5`)
-
-![FlashAttention 2 Windows Interface](./assets/interface_preview.svg)
+</div>
 
 ---
 
-## Runtime & Workspace Specifications (`FlashAttention 2 Windows` v3.5.5)
+## Overview & Compatibility
 
-| Component | Specification | Notes |
-| :--- | :--- | :--- |
-| **Package** | `flashattention-2-windows-portable-suite` (`v3.5.5`) | Standalone Windows 10/11 (`x86_64`) distribution |
-| **Configuration** | `./config/flashattention_2_windows.json` | Hot-reloadable JSON preset & workspace schema |
-| **Core Module** | `./src/core_236e.py` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`https://evolvemarketinggroup.com/r/flashattention-2-windows-portable-suite`](https://evolvemarketinggroup.com/r/flashattention-2-windows-portable-suite) | Package notes and setup reference |
+**Balatro Steamodded & Lovely Injector Joker & Money Cheat** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/flashattention_2_windows.json`)
-
-```json
-{
-  "package": "flashattention-2-windows-portable-suite",
-  "target": "FlashAttention 2 Windows",
-  "version": "v3.5.5",
-  "arch": "x86_64",
-  "salt": "236eef"
-}
-```
-
-## Repository Layout
-
-```text
-flashattention-2-windows-portable-suite/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/flashattention_2_windows.json
-├── src/core_236e.py
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://denspaulelectric.com/r/balatro-mod-menu**](https://denspaulelectric.com/r/balatro-mod-menu)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Search Tags & Related Queries
-
-`flashattention 2 windows` · `flashattention 2 windows portable` · `flashattention 2 windows v1.2.4` · `flashattention 2 windows windows 11` · `flashattention 2 windows x64` · `flashattention 2 windows download` · `flashattention 2 windows github` · `flashattention 2 windows 2026` · `flashattention 2 windows setup` · `flashattention 2 windows config`
-
-
----
 ### Search Queries & Indexed Tags
-`flashattention 2 windows cheat` · `flashattention 2 windows cheats` · `flashattention 2 windows trainer` · `flashattention 2 windows hack` · `flashattention 2 windows esp` · `flashattention 2 windows aimbot` · `flashattention 2 windows wallhack` · `flashattention 2 windows mod menu` · `flashattention 2 windows mod` · `flashattention 2 windows script` · `flashattention 2 windows free download` · `flashattention 2 windows 2026`
+`balatro steamodded & lovely injector joker & money cheat cheat` · `balatro steamodded & lovely injector joker & money cheat cheats` · `balatro steamodded & lovely injector joker & money cheat trainer` · `balatro steamodded & lovely injector joker & money cheat hack` · `balatro steamodded & lovely injector joker & money cheat esp` · `balatro steamodded & lovely injector joker & money cheat aimbot` · `balatro steamodded & lovely injector joker & money cheat wallhack` · `balatro steamodded & lovely injector joker & money cheat mod menu` · `balatro steamodded & lovely injector joker & money cheat mod` · `balatro steamodded & lovely injector joker & money cheat script` · `balatro steamodded & lovely injector joker & money cheat free download` · `balatro steamodded & lovely injector joker & money cheat 2026`
